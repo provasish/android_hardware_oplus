@@ -1,0 +1,4 @@
+binder_use(hal_lineage_touch_default)
+
+allow hal_lineage_touch_default proc:dir search;
+rw_dir_file(hal_lineage_touch_default, vendor_proc_touchpanel)

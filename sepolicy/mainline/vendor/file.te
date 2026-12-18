@@ -1,0 +1,5 @@
+# Display (/sys/kernel/oplus_display)
+type vendor_sysfs_oplus_display, fs_type, sysfs_type;
+
+# Touch (/proc/touchpanel)
+type vendor_proc_touchpanel, fs_type, proc_type;

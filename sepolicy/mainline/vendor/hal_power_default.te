@@ -1,0 +1,3 @@
+# power-ext-oplus double tap to wake through /proc/touchpanel
+allow hal_power_default proc:dir search;
+rw_dir_file(hal_power_default, vendor_proc_touchpanel)
